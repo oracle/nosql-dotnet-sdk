@@ -7,8 +7,8 @@ This is a README for the nosql-dotnet-doc branch of the
 
 Generated documentation is published on
 [GitHub](https://oracle.github.io/nosql-dotnet-sdk/) using the GitHub Pages
-facility. Publication is automatic based on changes pushed to this (gh-pages)
-branch of the
+facility. Publication is automatic when changes are pushed to the
+`nosql-dotnet-doc` branch of the
 [Oracle NoSQL Database .NET SDK](https://github.com/oracle/nosql-dotnet-sdk)
 repository.
 
@@ -22,22 +22,24 @@ a fresh clone of the nosql-dotnet-doc branch (see instructions below).
 
         git clone --single-branch --branch nosql-dotnet-doc https://github.com/oracle/nosql-dotnet-sdk.git nosql-dotnet-doc
 
-2. generate documentation in the master (or other designated) branch of the
-repository:
+2. Generate documentation from the SDK release tag with DocFX installed.
 
         $ cd <nosql-dotnet-sdk>
-        $ rm -rf doc/api
-        $ npm run docs
+        $ docfx Documentation/docfx.json
 
-3. copy generated doc to the nosql-dotnet-doc repo
+3. Copy the generated site to the `nosql-dotnet-doc` checkout and remove
+   stale generated files.
 
-        $ cp -r <nosql-dotnet-sdk>/Documentation/_site/* <nosql-dotnet-doc>
+        $ cp -R <nosql-dotnet-sdk>/Documentation/_site/. <nosql-dotnet-doc>/
 
-4. commit and push after double-checking the diff in the nosql-dotnet-doc
-repository
+4. Review the site and the diff in the `nosql-dotnet-doc` checkout, then
+   commit and push the documentation update.
 
         $ cd <nosql-dotnet-doc>
+        $ git status --short
+        $ git diff
+        $ git add -A
         $ git commit
-        $ git push
+        $ git push origin nosql-dotnet-doc
 
 The new documentation will automatically be published.

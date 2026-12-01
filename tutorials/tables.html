@@ -1,21 +1,21 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <!--[if IE]><![endif]-->
 <html>
-  
+
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>Create a NoSQLClient Instance | NoSQL SDK for .NET </title>
-    <meta name="viewport" content="width=device-width">
-    <meta name="title" content="Create a NoSQLClient Instance | NoSQL SDK for .NET ">
-    <meta name="generator" content="docfx 2.59.0.0">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+      <title> | NoSQL SDK for .NET </title>
+      <meta name="viewport" content="width=device-width">
+      <meta name="title" content=" | NoSQL SDK for .NET ">
     
-    <link rel="shortcut icon" href="../favicon.ico">
-    <link rel="stylesheet" href="../styles/docfx.vendor.css">
-    <link rel="stylesheet" href="../styles/docfx.css">
-    <link rel="stylesheet" href="../styles/main.css">
-    <meta property="docfx:navrel" content="../toc">
-    <meta property="docfx:tocrel" content="toc">
+    
+      <link rel="shortcut icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../styles/docfx.vendor.min.css">
+      <link rel="stylesheet" href="../styles/docfx.css">
+      <link rel="stylesheet" href="../styles/main.css">
+      <meta property="docfx:navrel" content="../toc.json">
+      <meta property="docfx:tocrel" content="toc.json">
     
     <meta property="docfx:rel" content="../">
     
@@ -23,7 +23,7 @@
   <body data-spy="scroll" data-target="#affix" data-offset="120">
     <div id="wrapper">
       <header>
-        
+
         <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
           <div class="container">
             <div class="navbar-header">
@@ -33,7 +33,7 @@
                 <span class="icon-bar"></span>
                 <span class="icon-bar"></span>
               </button>
-              
+
               <a class="navbar-brand" href="../index.html">
                 <img id="logo" class="svg" src="../Logo.png" alt="">
               </a>
@@ -44,7 +44,7 @@
                   <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
                 </div>
               </form>
-                
+
                 <ul class="nav level1 navbar-nav">
                       <li>
                           <a href="../index.html" title="Home">Home</a>
@@ -55,10 +55,11 @@
                       <li>
                           <a href="../api/Oracle.NoSQL.SDK.html" title="API Documentation">API Documentation</a>
                       </li>
-                </ul>    </div>
+                </ul>
+            </div>
           </div>
         </nav>
-        
+
         <div class="subnav navbar navbar-default">
           <div class="container hide-when-search" id="breadcrumb">
             <ul class="breadcrumb">
@@ -68,13 +69,13 @@
         </div>
       </header>
       <div class="container body-content">
-        
+
         <div id="search-results">
           <div class="search-list">Search Results for <span></span></div>
           <div class="sr-items">
             <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
           </div>
-          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+          <ul id="pagination" data-first=First data-prev=Previous data-next=Next data-last=Last></ul>
         </div>
       </div>
       <div role="main" class="container body-content hide-when-search">
@@ -90,7 +91,7 @@
               </div>
               <div class="sidetoc">
                 <div class="toc" id="toc">
-                  
+
                   <ul class="nav level1">
                     <li class="">
                       <a href="intro.html" title="Introduction" class="">Introduction</a>
@@ -104,7 +105,8 @@
                     <li class="active">
                       <a href="tables.html" title="Working With Tables" class="active">Working With Tables</a>
                     </li>
-                  </ul>        </div>
+                  </ul>
+                </div>
               </div>
             </div>
           </div>
@@ -136,11 +138,11 @@ that takes the path (absolute or relative to current directory) to that file.</p
 <p>Required configuration properties are different depending on what
 <a class="xref" href="../api/Oracle.NoSQL.SDK.ServiceType.html">Service Type</a> is used by your
 application.  Supported service types are Oracle NoSQL Cloud Service
-(<a class="xref" href="../api/Oracle.NoSQL.SDK.ServiceType.Cloud.html#Oracle_NoSQL_SDK_ServiceType_Cloud">ServiceType.Cloud</a>), Cloud
+(<a class="xref" href="../api/Oracle.NoSQL.SDK.ServiceType.html#Oracle_NoSQL_SDK_ServiceType_Cloud">ServiceType.Cloud</a>), Cloud
 Simulator
-(<a class="xref" href="../api/Oracle.NoSQL.SDK.ServiceType.CloudSim.html#Oracle_NoSQL_SDK_ServiceType_CloudSim">ServiceType.CloudSim</a>)
+(<a class="xref" href="../api/Oracle.NoSQL.SDK.ServiceType.html#Oracle_NoSQL_SDK_ServiceType_CloudSim">ServiceType.CloudSim</a>)
 and On-Premise Oracle NoSQL Database
-(<a class="xref" href="../api/Oracle.NoSQL.SDK.ServiceType.KVStore.html#Oracle_NoSQL_SDK_ServiceType_KVStore">ServiceType.KVStore</a>). All
+(<a class="xref" href="../api/Oracle.NoSQL.SDK.ServiceType.html#Oracle_NoSQL_SDK_ServiceType_KVStore">ServiceType.KVStore</a>). All
 service types require service endpoint or region and some require
 authentication/authorization information.  Other properties are optional and
 default values will be used if not explicitly provided.</p>
@@ -287,16 +289,16 @@ only launches the specified DDL operation by the service and does not
 wait for its completion.  The resulting
 <a class="xref" href="../api/Oracle.NoSQL.SDK.TableResult.html">TableResult</a> will most likely have one
 of intermediate table states such as
-<a class="xref" href="../api/Oracle.NoSQL.SDK.TableState.Creating.html#Oracle_NoSQL_SDK_TableState_Creating">TableState.Creating</a>,
-<a class="xref" href="../api/Oracle.NoSQL.SDK.TableState.Dropping.html#Oracle_NoSQL_SDK_TableState_Dropping">TableState.Dropping</a>
+<a class="xref" href="../api/Oracle.NoSQL.SDK.TableState.html#Oracle_NoSQL_SDK_TableState_Creating">TableState.Creating</a>,
+<a class="xref" href="../api/Oracle.NoSQL.SDK.TableState.html#Oracle_NoSQL_SDK_TableState_Dropping">TableState.Dropping</a>
 or
-<a class="xref" href="../api/Oracle.NoSQL.SDK.TableState.Updating.html#Oracle_NoSQL_SDK_TableState_Updating">TableState.Updating</a>
+<a class="xref" href="../api/Oracle.NoSQL.SDK.TableState.html#Oracle_NoSQL_SDK_TableState_Updating">TableState.Updating</a>
 (the latter happens when table is in the process of being altered by
 <em>ALTER TABLE</em> statement, table limits are being changed or one of the table
 indexes is being created or dropped).</p>
 <p>When the underlying operation completes, the table state should change to
-<a class="xref" href="../api/Oracle.NoSQL.SDK.TableState.Active.html#Oracle_NoSQL_SDK_TableState_Active">TableState.Active</a> or
-<a class="xref" href="../api/Oracle.NoSQL.SDK.TableState.Dropped.html#Oracle_NoSQL_SDK_TableState_Dropped">TableState.Dropped</a>
+<a class="xref" href="../api/Oracle.NoSQL.SDK.TableState.html#Oracle_NoSQL_SDK_TableState_Active">TableState.Active</a> or
+<a class="xref" href="../api/Oracle.NoSQL.SDK.TableState.html#Oracle_NoSQL_SDK_TableState_Dropped">TableState.Dropped</a>
 (if the DDL operation was <em>DROP TABLE</em>).</p>
 <p>You may asynchronously wait for table DDL operation completion by calling
 <a class="xref" href="../api/Oracle.NoSQL.SDK.TableResult.WaitForCompletionAsync.html">WaitForCompletionAsync</a>
@@ -315,8 +317,8 @@ by the service or throw an exception if the execution of the DDL operation
 failed.  The resulting
 <a class="xref" href="../api/Oracle.NoSQL.SDK.TableResult.html">TableResult</a> instance will
 have table state
-<a class="xref" href="../api/Oracle.NoSQL.SDK.TableState.Active.html#Oracle_NoSQL_SDK_TableState_Active">TableState.Active</a> or
-<a class="xref" href="../api/Oracle.NoSQL.SDK.TableState.Dropped.html#Oracle_NoSQL_SDK_TableState_Dropped">TableState.Dropped</a>
+<a class="xref" href="../api/Oracle.NoSQL.SDK.TableState.html#Oracle_NoSQL_SDK_TableState_Active">TableState.Active</a> or
+<a class="xref" href="../api/Oracle.NoSQL.SDK.TableState.html#Oracle_NoSQL_SDK_TableState_Dropped">TableState.Dropped</a>
 (if the DDL operation was <em>DROP TABLE</em>).</p>
 <pre><code class="lang-csharp">var client = new NoSQLClient(&quot;config.json&quot;);
 ............................................
@@ -603,9 +605,9 @@ as <a class="xref" href="../api/Oracle.NoSQL.SDK.GetOptions.html">GetOptions</a>
 <p>You can set consistency of a read operation using
 <a class="xref" href="../api/Oracle.NoSQL.SDK.Consistency.html">Consistency</a> enumeration. By default
 all read operations are eventually consistent (see
-<a href="%5BConsistency%5D(xref:Oracle.NoSQL.SDK.Consistency.Eventual)">Consistency.Eventual</a>.
+<a class="xref" href="../api/Oracle.NoSQL.SDK.Consistency.html#Oracle_NoSQL_SDK_Consistency_Eventual">Consistency.Eventual</a>).
 This type of read is less costly than those using absolute consistency (see
-<a href="%5BConsistency%5D(xref:Oracle.NoSQL.SDK.Consistency.Absolute)">Consistency.Absolute</a>.
+<a class="xref" href="../api/Oracle.NoSQL.SDK.Consistency.html#Oracle_NoSQL_SDK_Consistency_Absolute">Consistency.Absolute</a>).
 The default consistency for read operations may be set as
 <a class="xref" href="../api/Oracle.NoSQL.SDK.NoSQLConfig.Consistency.html#Oracle_NoSQL_SDK_NoSQLConfig_Consistency">Consistency</a> property of
 <a class="xref" href="../api/Oracle.NoSQL.SDK.NoSQLConfig.html">NoSQLConfig</a>.  You may also change
@@ -672,13 +674,13 @@ for a full description of the query language.</p>
 <p>To execute a query, you may call
 <a class="xref" href="../api/Oracle.NoSQL.SDK.NoSQLClient.QueryAsync.html">QueryAsync</a> method or
 call
-<a href="(xref:Oracle.NoSQL.SDK.NoSQLClient.GetQueryAsyncEnumerable*)">GetQueryAsyncEnumerable</a>
+<a class="xref" href="../api/Oracle.NoSQL.SDK.NoSQLClient.GetQueryAsyncEnumerable.html">GetQueryAsyncEnumerable</a>
 method and iterate over the resulting async enumerable.</p>
 <p>You may pass options to each of these methods as
 <a class="xref" href="../api/Oracle.NoSQL.SDK.QueryOptions.html">QueryOptions</a>.
 <a class="xref" href="../api/Oracle.NoSQL.SDK.NoSQLClient.QueryAsync.html">QueryAsync</a> method (as well as
 each iteration step over
-<a href="(xref:Oracle.NoSQL.SDK.NoSQLClient.GetQueryAsyncEnumerable*)">GetQueryAsyncEnumerable</a>
+<a class="xref" href="../api/Oracle.NoSQL.SDK.NoSQLClient.GetQueryAsyncEnumerable.html">GetQueryAsyncEnumerable</a>)
 return
 <em>Task&lt;<a class="xref" href="../api/Oracle.NoSQL.SDK.QueryResult-1.html">QueryResult</a>&lt;<a class="xref" href="../api/Oracle.NoSQL.SDK.RecordValue.html">RecordValue</a>&gt;&gt;</em>.
 <a class="xref" href="../api/Oracle.NoSQL.SDK.QueryResult-1.html">QueryResult</a> contains query results
@@ -1204,8 +1206,9 @@ include throttling exceptions as well as other exceptions where a resource is
 temporarily anavailable.  Some other subclasses of
 <a class="xref" href="../api/Oracle.NoSQL.SDK.NoSQLException.html">NoSQLException</a> may also be
 retryable depending on the conditions under which the exception occurred.  See
-API documentation for details.  In addition, network-related errors are
-retryable because most network conditions are temporary.</li>
+API documentation for details.  In addition, network-related errors may be
+retryable for operations that are safe to replay, because most network
+conditions are temporary.</li>
 <li>Exceptions that should not be retried because they will still fail after
 retry.  They include exceptions such as
 <a class="xref" href="../api/Oracle.NoSQL.SDK.TableNotFoundException.html">TableNotFoundException</a>,
@@ -1286,7 +1289,7 @@ plan to retry the operations within your application instead.  To disable
 retries, set
 <a class="xref" href="../api/Oracle.NoSQL.SDK.NoSQLConfig.RetryHandler.html#Oracle_NoSQL_SDK_NoSQLConfig_RetryHandler">RetryHandler</a>
 property of <a class="xref" href="../api/Oracle.NoSQL.SDK.NoSQLConfig.html">NoSQLConfig</a> to
-<a class="xref" href="../api/Oracle.NoSQL.SDK.NoSQLConfig.NoRetries.html#Oracle_NoSQL_SDK_NoSQLConfig_NoRetries">NoRetries</a>:</p>
+<a class="xref" href="../api/Oracle.NoSQL.SDK.NoSQLConfig.NoRetries.html">NoRetries</a>:</p>
 <pre><code class="lang-csharp">var client = new NoSQLClient(
     new NoSQLConfig
     {
@@ -1481,27 +1484,21 @@ methods retrive this information by executing <em>SHOW</em> commands (such as
 <em>SHOW AS JSON NAMESPACES</em>) and parsing the JSON output of the command which is
 returned as <a class="xref" href="../api/Oracle.NoSQL.SDK.AdminResult.Output.html#Oracle_NoSQL_SDK_AdminResult_Output">Output</a> property of
 <a class="xref" href="../api/Oracle.NoSQL.SDK.AdminResult.html">AdminResult</a>.</p>
+
 </article>
           </div>
-          
+
           <div class="hidden-sm col-md-2" role="complementary">
             <div class="sideaffix">
-              <div class="contribution">
-                <ul class="nav">
-                  <li>
-                    <a href="https://github.com//oracle/nosql-dotnet-sdk/blob/main/Documentation/tutorials/tables.md/#L1" class="contribution-link">Improve this Doc</a>
-                  </li>
-                </ul>
-              </div>
               <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
-                <h5>In This Article</h5>
+                <h5>In this article</h5>
                 <div></div>
               </nav>
             </div>
           </div>
         </div>
       </div>
-      
+
       <footer>
         <div class="grad-bottom"></div>
         <div class="footer">
@@ -1509,14 +1506,14 @@ returned as <a class="xref" href="../api/Oracle.NoSQL.SDK.AdminResult.Output.htm
             <span class="pull-right">
               <a href="#top">Back to top</a>
             </span>
-            <span>Copyright © 2020, 2024 Oracle and/or its affiliates. All rights reserved.</span>
-            
+      <span>Copyright © 2020, 2024 Oracle and/or its affiliates. All rights reserved.</span>
+      
           </div>
         </div>
       </footer>
     </div>
-    
-    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+
+    <script type="text/javascript" src="../styles/docfx.vendor.min.js"></script>
     <script type="text/javascript" src="../styles/docfx.js"></script>
     <script type="text/javascript" src="../styles/main.js"></script>
   </body>
