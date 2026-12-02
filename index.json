@@ -4912,7 +4912,7 @@
   "index.html": {
     "href": "index.html",
     "title": "Oracle NoSQL Database .NET SDK | NoSQL SDK for .NET",
-    "summary": "Oracle NoSQL Database .NET SDK This is version 5.2 of Oracle NoSQL Database .NET SDK for Oracle NoSQL Database. It supports both the Oracle NoSQL Database Cloud Service and the on-premise product, Oracle NoSQL Database. Supported platform is .NET 10.0 or later supported versions. To get started, see tutorials and API reference."
+    "summary": "Oracle NoSQL Database .NET SDK This is version 6.0.0 of the Oracle NoSQL Database .NET SDK. It supports both the Oracle NoSQL Database Cloud Service and the on-premise product, Oracle NoSQL Database. The SDK requires .NET 8 or later and targets .NET 8, .NET 9, and .NET 10. To get started, see tutorials and API reference."
   },
   "tutorials/connect-cloud.html": {
     "href": "tutorials/connect-cloud.html",
