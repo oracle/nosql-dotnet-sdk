@@ -226,6 +226,9 @@ namespace Oracle.NoSQL.SDK
         private static readonly Realm OC52 = new Realm("oc52",
             "oraclecloud52.com");
 
+        private static readonly Realm OC53 = new Realm("oc53",
+            "oraclecloud53.com");
+
         private static readonly Realm OC54 = new Realm("oc54",
             "portalclarocco.com.br");
 
@@ -450,6 +453,12 @@ namespace Oracle.NoSQL.SDK
             "af-nairobi-1", "kxt", OC1);
 
         /// <summary>
+        /// Realm: OC1, RegionID: af-settat-1, RegionKey: mua
+        /// </summary>
+        public static readonly Region AF_SETTAT_1 = new Region(
+            "af-settat-1", "mua", OC1);
+
+        /// <summary>
         /// Realm: OC1, RegionID: ap-batam-1, RegionKey: hsg
         /// </summary>
         public static readonly Region AP_BATAM_1 = new Region(
@@ -480,6 +489,12 @@ namespace Oracle.NoSQL.SDK
             "ap-hyderabad-1", "hyd", OC1);
 
         /// <summary>
+        /// Realm: OC1, RegionID: ap-kualalumpur-1, RegionKey: jbz
+        /// </summary>
+        public static readonly Region AP_KUALALUMPUR_1 = new Region(
+            "ap-kualalumpur-1", "jbz", OC1);
+
+        /// <summary>
         /// Realm: OC1, RegionID: ap-kulai-1, RegionKey: fyv
         /// </summary>
         public static readonly Region AP_KULAI_1 = new Region(
@@ -508,6 +523,12 @@ namespace Oracle.NoSQL.SDK
         /// </summary>
         public static readonly Region AP_OSAKA_1 = new Region(
             "ap-osaka-1", "kix", OC1);
+
+        /// <summary>
+        /// Realm: OC1, RegionID: ap-pathumthani-2, RegionKey: jdg
+        /// </summary>
+        public static readonly Region AP_PATHUMTHANI_2 = new Region(
+            "ap-pathumthani-2", "jdg", OC1);
 
         /// <summary>
         /// Realm: OC1, RegionID: ap-seoul-1, RegionKey: icn
@@ -714,6 +735,12 @@ namespace Oracle.NoSQL.SDK
             "us-abilene-1", "abl", OC1);
 
         /// <summary>
+        /// Realm: OC1, RegionID: us-abilene-2, RegionKey: jcn
+        /// </summary>
+        public static readonly Region US_ABILENE_2 = new Region(
+            "us-abilene-2", "jcn", OC1);
+
+        /// <summary>
         /// Realm: OC1, RegionID: us-ashburn-1, RegionKey: iad
         /// </summary>
         public static readonly Region US_ASHBURN_1 = new Region(
@@ -748,6 +775,12 @@ namespace Oracle.NoSQL.SDK
         /// </summary>
         public static readonly Region US_DESMOINES_1 = new Region(
             "us-desmoines-1", "kqq", OC1);
+
+        /// <summary>
+        /// Realm: OC1, RegionID: us-fargo-1, RegionKey: hzz
+        /// </summary>
+        public static readonly Region US_FARGO_1 = new Region(
+            "us-fargo-1", "hzz", OC1);
 
         /// <summary>
         /// Realm: OC1, RegionID: us-lenexa-1, RegionKey: lxo
@@ -1254,10 +1287,34 @@ namespace Oracle.NoSQL.SDK
             "sa-riodejaneiro-1", "hnw", OC52);
 
         /// <summary>
+        /// Realm: OC52, RegionID: sa-saopaulo-2, RegionKey: shh
+        /// </summary>
+        public static readonly Region SA_SAOPAULO_2 = new Region(
+            "sa-saopaulo-2", "shh", OC52);
+
+        /// <summary>
+        /// Realm: OC53, RegionID: sa-charlieville-2, RegionKey: pzn
+        /// </summary>
+        public static readonly Region SA_CHARLIEVILLE_2 = new Region(
+            "sa-charlieville-2", "pzn", OC53);
+
+        /// <summary>
+        /// Realm: OC53, RegionID: sa-nassau-1, RegionKey: rto
+        /// </summary>
+        public static readonly Region SA_NASSAU_1 = new Region(
+            "sa-nassau-1", "rto", OC53);
+
+        /// <summary>
         /// Realm: OC54, RegionID: sa-belenzinho-1, RegionKey: trx
         /// </summary>
         public static readonly Region SA_BELENZINHO_1 = new Region(
             "sa-belenzinho-1", "trx", OC54);
+
+        /// <summary>
+        /// Realm: OC54, RegionID: sa-buenosaires-2, RegionKey: afh
+        /// </summary>
+        public static readonly Region SA_BUENOSAIRES_2 = new Region(
+            "sa-buenosaires-2", "afh", OC54);
 
         /// <summary>
         /// Realm: OC54, RegionID: sa-saopaulo-3, RegionKey: lmp
@@ -1306,6 +1363,12 @@ namespace Oracle.NoSQL.SDK
         /// </summary>
         public static readonly Region US_TUKWILA_7 = new Region(
             "us-tukwila-7", "xac", OC62);
+
+        /// <summary>
+        /// Realm: OC64, RegionID: ap-kyushu-1, RegionKey: jcz
+        /// </summary>
+        public static readonly Region AP_KYUSHU_1 = new Region(
+            "ap-kyushu-1", "jcz", OC64);
 
         /// <summary>
         /// Realm: OC64, RegionID: ap-tokyo-2, RegionKey: jcu
